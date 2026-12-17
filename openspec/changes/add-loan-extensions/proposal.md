@@ -6,7 +6,7 @@ Borrowers sometimes need artworks for longer than first agreed. The museum needs
 
 ## What Changes
 
-- A borrower can ask to extend an approved loan.
+- A borrower can ask to extend an approved loan, before or after its works have left. The registrar's office records the request.
 - Each loan can have only one extension request.
 - An extension adds at most three months to the return date.
 - The request must arrive at least thirty days before the return date.
@@ -25,8 +25,10 @@ None. The head of the registrar's office still decides new loan requests (`loan-
 ## Impact
 
 - Depends on `add-loan-requests`: an extension applies to an approved loan.
-- Needs each approved loan to have a return date. `add-loan-requests` does not record one yet.
-- Users: borrowers, who ask for extensions, and the committee, which decides them.
+- Uses the return date recorded with each loan request in `add-loan-requests`.
+- Uses the committee members marked in `add-users-and-documents`.
+- Open question: Elena first said an extension can be asked for even after the return date, then denied it, and later said thirty days before. The specs assume thirty days before. See `openspec/questions-interview-2.md`.
+- Users: registrar's office staff, who record the borrower's request, and the committee, which decides it.
 
 ## Rollback Plan
 
