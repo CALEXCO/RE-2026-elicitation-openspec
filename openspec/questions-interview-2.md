@@ -7,13 +7,13 @@ Each question says the change it comes from and what the specs assume now.
 ## People and roles
 
 - [ ] Do borrowers enter their requests themselves, or does your office enter them for the borrower?
-  - From: all changes. Assumed: borrowers use the system themselves. But `add-users-and-documents` lists only museum staff as users.
+  - From: all changes. Assumed: borrowers do not use the system; the registrar's office records their requests, extension requests and damage reports.
 - [ ] Who sends works out, records returns and puts works on display? Any member of staff, or specific people?
   - From: `add-loan-return-and-condition`. Assumed: any museum staff member.
 - [ ] If you are away, can someone else approve or reject a loan?
   - From: `add-loan-requests`. Assumed: no, only the head of the registrar's office.
 - [ ] Which committee decides extensions? Who sits on it? Are you on it?
-  - From: `add-loan-extensions`. Assumed: a fixed group of staff, separate from the head.
+  - From: `add-loan-extensions`. Assumed: some users are marked as committee members.
 - [ ] What does each person do in the system? For example, can curators or the director change a loan, or only look at it?
   - From: `add-users-and-documents`. Assumed: everyone can see every loan and attach documents; only the named roles make decisions.
 - [ ] Does each person have their own sign-in, or does an office share one?
@@ -37,7 +37,7 @@ Each question says the change it comes from and what the specs assume now.
 - [ ] What must a request include? For example: the exhibition name, its venue, its closing date, the return date, insurance or transport details.
   - From: `add-loan-requests`. Assumed: borrower, artworks and opening date only.
 - [ ] When is the return date set, and by whom? Is there a longest loan you allow?
-  - From: `add-loan-extensions`. Assumed: every approved loan has a return date, but nothing records it yet.
+  - From: `add-loan-extensions`. Assumed: the borrower states the return date in the request.
 - [ ] Which organisations count as "public institutions"? Universities, libraries, city councils? Foreign ones?
   - From: `add-loan-requests`. Assumed: the borrower states its kind and we trust it.
 - [ ] Are the thirty days calendar days? Which date counts as the day a request "arrives"?
@@ -50,12 +50,23 @@ Each question says the change it comes from and what the specs assume now.
   - From: `add-loan-requests`. Assumed: no reason, no notice.
 - [ ] Is there a deadline for your decision?
   - From: `add-loan-requests`. Assumed: no deadline.
+- [ ] What happens if a request arrives less than thirty days before the opening?
+  - From: `add-loan-requests`. In interview 1 Elena did not know. Assumed: it is refused.
+- [ ] Requests must arrive at least thirty days before the opening, but you said reviewing one takes about sixty days. How do both fit together?
+  - From: `add-loan-requests`. Contradiction in interview 1. Assumed: the thirty-day rule; the sixty days are not in the specs.
 - [ ] Can a borrower change or withdraw a request, or cancel an approved loan?
   - From: `add-loan-requests`. Assumed: no.
-- [ ] Do you charge fees, or ask for insurance, before a work leaves?
-  - From: not discussed. Assumed: out of scope.
+- [ ] You mentioned arranging insurance and creating a loan agreement. Who does each, and what must they include? Must they be ready before a work leaves?
+  - From: interview 1 (Elena listed them as loan steps). Assumed: mentioned but not detailed; no requirement written yet.
+- [ ] Do you charge the borrower any fees?
+  - From: not discussed. Assumed: no requirement written.
 
 ## Extensions
+
+- [ ] Can a borrower ask for an extension after the return date has passed?
+  - From: `add-loan-extensions`. In interview 1 Elena said yes, then no, then said thirty days before the return date. Assumed: at least thirty days before.
+- [ ] Can a borrower ask for an extension while the works are already at their exhibition?
+  - From: `add-loan-extensions`. Assumed: yes, before or after the works leave.
 
 - [ ] If the committee rejects an extension, can the borrower ask again?
   - From: `add-loan-extensions`. Assumed: no, a loan has only one extension request.
