@@ -1,0 +1,89 @@
+# Questions for interview 2
+
+Points that interview 1 left unclear, and assumptions the specs make. Ask Elena in everyday words. Tick a question when it is answered and update the specs.
+
+Each question says the change it comes from and what the specs assume now.
+
+## People and roles
+
+- [ ] Do borrowers enter their requests themselves, or does your office enter them for the borrower?
+  - From: all changes. Assumed: borrowers use the system themselves. But `add-users-and-documents` lists only museum staff as users.
+- [ ] Who sends works out, records returns and puts works on display? Any member of staff, or specific people?
+  - From: `add-loan-return-and-condition`. Assumed: any museum staff member.
+- [ ] If you are away, can someone else approve or reject a loan?
+  - From: `add-loan-requests`. Assumed: no, only the head of the registrar's office.
+- [ ] Which committee decides extensions? Who sits on it? Are you on it?
+  - From: `add-loan-extensions`. Assumed: a fixed group of staff, separate from the head.
+- [ ] What does each person do in the system? For example, can curators or the director change a loan, or only look at it?
+  - From: `add-users-and-documents`. Assumed: everyone can see every loan and attach documents; only the named roles make decisions.
+- [ ] Does each person have their own sign-in, or does an office share one?
+  - From: `add-users-and-documents`. Assumed: each person has their own.
+- [ ] Who adds a new member of staff to the system, or removes someone who leaves?
+  - From: `add-users-and-documents`. Assumed: not covered.
+- [ ] If two people change the same loan at the same moment, what should happen?
+  - From: `add-users-and-documents`. Assumed: not defined; several people can work at once.
+
+## Documents
+
+- [ ] What documents do you attach to a loan? For example: the contract, insurance certificate, facility report, photos.
+  - From: `add-users-and-documents`. Assumed: any file.
+- [ ] Should anyone be kept from seeing some documents?
+  - From: `add-users-and-documents`. Assumed: every user can see every document.
+- [ ] Can a document be removed or replaced? By whom?
+  - From: `add-users-and-documents`. Assumed: no; documents can only be added.
+
+## Loan requests
+
+- [ ] What must a request include? For example: the exhibition name, its venue, its closing date, the return date, insurance or transport details.
+  - From: `add-loan-requests`. Assumed: borrower, artworks and opening date only.
+- [ ] When is the return date set, and by whom? Is there a longest loan you allow?
+  - From: `add-loan-extensions`. Assumed: every approved loan has a return date, but nothing records it yet.
+- [ ] Which organisations count as "public institutions"? Universities, libraries, city councils? Foreign ones?
+  - From: `add-loan-requests`. Assumed: the borrower states its kind and we trust it.
+- [ ] Are the thirty days calendar days? Which date counts as the day a request "arrives"?
+  - From: `add-loan-requests`. Assumed: calendar days, from the day it is entered.
+- [ ] Are some works never lent? What if a work is already on loan or on display at those dates?
+  - From: `add-loan-requests`. Assumed: any work can be requested at any time.
+- [ ] If a request asks for several works, can you approve some and reject others?
+  - From: `add-loan-requests`. Assumed: the whole request is approved or rejected.
+- [ ] Do you give a reason when you reject a request? How does the borrower find out?
+  - From: `add-loan-requests`. Assumed: no reason, no notice.
+- [ ] Is there a deadline for your decision?
+  - From: `add-loan-requests`. Assumed: no deadline.
+- [ ] Can a borrower change or withdraw a request, or cancel an approved loan?
+  - From: `add-loan-requests`. Assumed: no.
+- [ ] Do you charge fees, or ask for insurance, before a work leaves?
+  - From: not discussed. Assumed: out of scope.
+
+## Extensions
+
+- [ ] If the committee rejects an extension, can the borrower ask again?
+  - From: `add-loan-extensions`. Assumed: no, a loan has only one extension request.
+- [ ] Are the three months counted from the current return date? Is a shorter extension allowed?
+  - From: `add-loan-extensions`. Assumed: yes to both.
+- [ ] What happens if the committee has not decided by the return date?
+  - From: `add-loan-extensions`. Assumed: nothing; the old return date stands.
+- [ ] Does the borrower get the committee's answer and reason?
+  - From: `add-loan-extensions`. Assumed: no notice.
+
+## Condition and damage
+
+- [ ] Who makes the condition report before a work leaves? What goes in it (text, photos)?
+  - From: `add-loan-return-and-condition`. Assumed: museum staff record it; contents not defined.
+- [ ] Do the twenty-four hours start when the damage happens or when it is found?
+  - From: `add-loan-return-and-condition`. Assumed: when it is found.
+- [ ] What happens after a damage report, or a late one? Does the work come back early? Who pays?
+  - From: `add-loan-return-and-condition`. Assumed: the report is recorded and late ones are marked; nothing more.
+- [ ] What happens when the conservator finds new damage on return?
+  - From: `add-loan-return-and-condition`. Assumed: the finding is recorded; nothing more.
+- [ ] Must the conservator check a returned work before it can go on display?
+  - From: `add-loan-return-and-condition`. Assumed: no; only the forty-eight hours' rest blocks display.
+
+## Returns
+
+- [ ] What happens if a work comes back after its return date?
+  - From: `add-loan-return-and-condition`. Assumed: nothing; the return is recorded.
+- [ ] Does the forty-eight hours' rest also apply to works going into storage, or only to display?
+  - From: `add-loan-return-and-condition`. Assumed: only display.
+- [ ] Do you track a work while it travels, or only when it leaves and when it comes back?
+  - From: `add-loan-return-and-condition`. Assumed: only leaving and coming back.

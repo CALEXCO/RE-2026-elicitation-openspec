@@ -7,6 +7,9 @@ context: |
   We value backwards compatibility for all public APIs
   Keep every file concise and easy to read: short sentences, no filler
   Use as few languages as possible; do not add a new language or tool when an existing one works
+  Record every unclear point or assumption as a question for Elena in openspec/questions-interview-2.md:
+  add it under its topic, in everyday business language, with the change it comes from and what the specs assume now;
+  do not repeat a question already there
 
 rules:
   proposal:
