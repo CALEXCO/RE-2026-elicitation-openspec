@@ -14,6 +14,14 @@ The system SHALL know each user by name and give each one role: head of the regi
 - **WHEN** the user signs in
 - **THEN** the system treats them as a curator
 
+### Requirement: Committee members
+The system SHALL let a user be marked as a committee member, in addition to their role.
+
+#### Scenario: Curator on the committee
+- **GIVEN** a curator marked as a committee member
+- **WHEN** the curator signs in
+- **THEN** the system treats them as a curator and as a committee member
+
 ### Requirement: Only known users get in
 The system SHALL let only its known users sign in. Each user SHALL sign in as themselves.
 

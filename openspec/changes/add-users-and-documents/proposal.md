@@ -7,9 +7,10 @@ The other changes refer to people with different roles, such as the head of the 
 ## What Changes
 
 - The system has named users, each with one role: head of the registrar's office, registrar's office staff, curator, conservator or director.
-- Today that is ten people: the head, three registrar's office staff, four curators, one conservator and the director.
 - Each user signs in as themselves, so the system knows their role.
 - Several users can work in the system at the same time.
+- Some users can be marked as committee members. The committee decides extensions.
+- Borrowers do not use the system. The registrar's office records what they send.
 - Users can attach documents to a loan and see the documents attached to it.
 
 ## Capabilities
@@ -26,8 +27,7 @@ None. There are no main specs yet.
 ## Impact
 
 - Gives a role to the people named in `add-loan-requests` (head of the registrar's office) and `add-loan-return-and-condition` (conservator).
-- Borrowers are not in this user list, but other changes have borrowers using the system. This is still open.
-- The committee in `add-loan-extensions` is not defined here. This is still open.
+- Defines the committee members who decide extensions in `add-loan-extensions`. Who sits on the committee is still open.
 
 ## Rollback Plan
 
