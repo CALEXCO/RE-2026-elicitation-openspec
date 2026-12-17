@@ -11,12 +11,12 @@ The system SHALL accept a loan request only if every work it names is in the col
 
 #### Scenario: All works are in the catalogue
 - **GIVEN** a museum asking for two works that are both in the catalogue, for an exhibition that opens in 45 days
-- **WHEN** the request is submitted
+- **WHEN** staff record the request
 - **THEN** the system records the request as pending a decision
 
 #### Scenario: A work is not in the catalogue
 - **GIVEN** a request naming a work that is not in the catalogue
-- **WHEN** the request is submitted
+- **WHEN** staff record the request
 - **THEN** the system refuses the request
 - **AND** says which work is not in the catalogue
 
