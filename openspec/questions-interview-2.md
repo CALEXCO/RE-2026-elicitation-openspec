@@ -87,3 +87,23 @@ Each question says the change it comes from and what the specs assume now.
   - From: `add-loan-return-and-condition`. Assumed: only display.
 - [ ] Do you track a work while it travels, or only when it leaves and when it comes back?
   - From: `add-loan-return-and-condition`. Assumed: only leaving and coming back.
+
+## Tracking
+
+- [ ] Inside the museum, do you need to know where a work is (which room, on display or in storage)?
+  - From: `add-loan-tracking-and-integrations`. Assumed: only "at the museum" or "out on loan at" a borrower.
+- [ ] When a loan has several works, is the loan "out" when the first work leaves, or when all have left? "Back" when all have returned?
+  - From: `add-loan-tracking-and-integrations`. Assumed: out when the first leaves; back when all have returned.
+- [ ] Which loan states do you use day to day? Are there others, such as "cancelled" or "in preparation"?
+  - From: `add-loan-tracking-and-integrations`. Assumed: pending a decision, approved, rejected, out on loan, returned.
+
+## Other systems
+
+- [ ] What does the loan system need from the collections catalogue? Only a work's number and title, or more, such as its value or location?
+  - From: `add-loan-tracking-and-integrations`. Assumed: the list of works and their details, read only.
+- [ ] Should the loan system ever change the catalogue, for example to mark a work as out on loan?
+  - From: `add-loan-tracking-and-integrations`. Assumed: no.
+- [ ] What should the loan system and the accounting system tell each other? For example, fees, insurance costs or transport costs.
+  - From: `add-loan-tracking-and-integrations`. Assumed: nothing yet; no requirement written.
+- [ ] If the catalogue cannot be reached, should work on loans stop or carry on?
+  - From: `add-loan-tracking-and-integrations`. Assumed: not defined.
