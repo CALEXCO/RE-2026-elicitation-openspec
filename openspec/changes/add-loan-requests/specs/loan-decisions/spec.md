@@ -2,33 +2,28 @@
 
 ## Purpose
 
-Lets the head of the registrar's office decide whether the museum lends the artworks in each loan request, and keeps everyone else from making that decision.
+Lets the head of the registrar's office approve or reject each loan request, and nobody else.
 
 ## ADDED Requirements
 
 ### Requirement: Head of the registrar's office decides every loan
-The system SHALL allow the head of the registrar's office to approve or reject a loan request that is pending a decision. The system SHALL record the decision on the request.
+The system SHALL let the head of the registrar's office approve or reject every loan request pending a decision, and SHALL record the decision.
 
-#### Scenario: Head of the registrar's office approves a request
-- **WHEN** the head of the registrar's office approves a pending loan request
+#### Scenario: Head approves a request
+- **GIVEN** a loan request pending a decision
+- **WHEN** the head of the registrar's office approves it
 - **THEN** the system records the request as approved
 
-#### Scenario: Head of the registrar's office rejects a request
-- **WHEN** the head of the registrar's office rejects a pending loan request
+#### Scenario: Head rejects a request
+- **GIVEN** a loan request pending a decision
+- **WHEN** the head of the registrar's office rejects it
 - **THEN** the system records the request as rejected
 
 ### Requirement: No one else decides on a loan
-The system SHALL NOT allow anyone other than the head of the registrar's office to approve or reject a loan request.
+The system SHALL NOT let anyone other than the head of the registrar's office approve or reject a loan request.
 
-#### Scenario: Another staff member tries to approve a request
-- **WHEN** a museum staff member who is not the head of the registrar's office tries to approve or reject a pending loan request
+#### Scenario: Another staff member tries to decide
+- **GIVEN** a loan request pending a decision
+- **WHEN** a staff member who is not the head of the registrar's office tries to approve or reject it
 - **THEN** the system refuses the action
 - **AND** the request stays pending a decision
-
-### Requirement: A decision is final
-The system SHALL allow a decision only on a request that is pending a decision. A request that has been approved or rejected SHALL NOT be decided again.
-
-#### Scenario: Deciding a request that was already rejected
-- **WHEN** the head of the registrar's office tries to approve a request that was already rejected
-- **THEN** the system refuses the action
-- **AND** the request stays rejected

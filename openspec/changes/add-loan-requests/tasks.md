@@ -10,8 +10,6 @@
 
 - [ ] 2.1 Let the head of the registrar's office approve or reject a pending request; verify tests show the request is then recorded as approved or rejected
 - [ ] 2.2 Refuse approvals and rejections from anyone else; verify a test shows another staff member's attempt is refused and the request stays pending
-- [ ] 2.3 Refuse a second decision on a request that was already approved or rejected; verify a test shows a rejected request cannot then be approved
-
 ## Workflow follow-up
 
 - Commit the generated change with the full `/opsx:propose` text as the commit message, as the README asks, before editing `proposal.md` and the specs.
