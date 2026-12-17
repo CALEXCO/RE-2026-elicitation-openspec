@@ -21,16 +21,16 @@ The system SHALL let museum staff record a condition report for a work on an app
 - **AND** says that a condition report is needed first
 
 ### Requirement: Damage reported within twenty-four hours
-The system SHALL let a borrower report damage to a work it has on loan, with the time the damage was found. The system SHALL record every damage report. It SHALL mark a report as late when it arrives more than twenty-four hours after the damage was found.
+The system SHALL let registrar's office staff record a damage report from a borrower about a work it has on loan, with the time the borrower found the damage and the time the report arrived. The system SHALL record every damage report. It SHALL mark a report as late when it arrived more than twenty-four hours after the damage was found.
 
 #### Scenario: Damage reported in time
 - **GIVEN** a work out on loan, damaged and found damaged at 10:00
-- **WHEN** the borrower reports the damage at 18:00 the same day
+- **WHEN** staff record the borrower's report, which arrived at 18:00 the same day
 - **THEN** the system records the damage report on time
 
 #### Scenario: Damage reported late
 - **GIVEN** a work out on loan, found damaged at 10:00 on Monday
-- **WHEN** the borrower reports the damage at 11:00 on Tuesday
+- **WHEN** staff record the borrower's report, which arrived at 11:00 on Tuesday
 - **THEN** the system records the damage report
 - **AND** marks it as late
 

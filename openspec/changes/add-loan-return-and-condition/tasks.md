@@ -3,7 +3,7 @@
 ## 1. Condition
 
 - [ ] 1.1 Record condition reports and block departure without one; test that a work with a report leaves and one without is refused
-- [ ] 1.2 Record damage reports and mark those over twenty-four hours as late; test an on-time and a late report
+- [ ] 1.2 Let staff record borrowers' damage reports and mark those over twenty-four hours as late; test an on-time and a late report
 - [ ] 1.3 Let the conservator record the check against the condition report; test a check with no change and one with new damage
 
 ## 2. Returns

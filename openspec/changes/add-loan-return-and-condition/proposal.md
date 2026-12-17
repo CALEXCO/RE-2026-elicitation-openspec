@@ -8,7 +8,7 @@ Loaned works can be damaged away from the museum. The museum needs a record of e
 
 - A condition report is made for each work before it leaves on loan.
 - A work cannot leave without a condition report.
-- The borrower reports any damage within twenty-four hours.
+- The borrower reports any damage within twenty-four hours. The registrar's office records the report.
 - When the work returns, the conservator compares it with its condition report and records the result.
 - A returned work rests for forty-eight hours before it can go on display again.
 
@@ -25,7 +25,7 @@ None. There are no main specs yet.
 
 ## Impact
 
-- Users: borrowers, who report damage; the conservator, who checks returned works; museum staff, who send works out and put them on display.
+- Users: registrar's office staff, who record the damage reports borrowers send; the conservator, who checks returned works; museum staff, who send works out and put them on display.
 - Depends on `add-loan-requests`: works leave only on an approved loan.
 
 ## Rollback Plan
